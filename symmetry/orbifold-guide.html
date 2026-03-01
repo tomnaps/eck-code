@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<title>orbifold-guide.html</title>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+
+<link rel='stylesheet' href='./simple.css'>
+<link rel='stylesheet' href='./my-custom.css'>
+
+</head>
+
+<body>
+
+<h2>1. Step 1 – Look for rotations</h2>
+<p>Identify "interesting" points and mentally rotate the pattern around that point.</p>
+<ul>
+<li>If a full turn repeats after:<ul>
+<li>180°: <strong>2-fold</strong> rotation → the orbifold has a “2”.</li>
+<li>120°: <strong>3-fold</strong> rotation → the orbifold has a “3”.</li>
+<li>90°: <strong>4-fold</strong> rotation → the orbifold has a “4”.</li>
+<li>60°: <strong>6-fold</strong> rotation → the orbifold has a “6”.</li>
+</ul>
+</li>
+</ul>
+<p>Heuristic:</p>
+<ul>
+<li>Find the <strong>smallest nontrivial rotation</strong> that appears anywhere:<ul>
+<li>Smallest is 6-fold → the symbol will contain “6” (632 or *632).</li>
+<li>Smallest is 4-fold → the symbol will contain “4” (442, <em>442 or 4</em>2).</li>
+<li>Smallest is 3-fold → the symbol will contain “3” (333, <em>333 or 3</em>3).</li>
+<li>Smallest is 2fold → the symbol will have only 2s (2222, <em>2222, 2</em>22, 22*, 22×).</li>
+</ul>
+</li>
+</ul>
+<p>Circle visible rotation centers in colored pen: all order-6 one color, order-4 another, etc.</p>
+<hr />
+<h2>2. Step 2 – Look for mirror lines (the asterisk *)</h2>
+<p>Hunt for mirror symmetry: can you place a straight line so that the picture reflects exactly across it?</p>
+<ul>
+<li>If there is <strong>any mirror line at all</strong>, the symbol has a “*” (asterisk) somewhere.</li>
+<li>If there is <strong>no mirror line</strong>, there is <strong>no “*”</strong>.</li>
+</ul>
+<p>Quick mirror tests:</p>
+<ul>
+<li>Vertical mirrors: left and right sides of a motif match like a face.</li>
+<li>Horizontal mirrors: top and bottom match.</li>
+<li>Diagonal mirrors: try a 45° or 60° slanted line through a motif.</li>
+</ul>
+<p>So, for example:</p>
+<ul>
+<li>“I see at least one mirror line” → answer must be one of: <em>632, </em>442, 4<em>2, </em>333, 3<em>3, </em>2222, 2<em>22, 22</em>, *<em>, </em>×.</li>
+<li>“I see no mirror line” → answer must be one of: 632, 442, 333, 2222, ××, o.</li>
+</ul>
+<hr />
+<h2>3. Step 3 – If mirrors exist, where are the rotation centers?</h2>
+<p>Use this rule-of-thumb table:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Visual cue you tell them to test</th>
+<th style="text-align: left;">Likely orbifold symbol</th>
+<th style="text-align: left;">Short description to share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6-fold rotations and mirrors, mirrors go
+<strong>through</strong> the 6-fold centers</td>
+<td style="text-align: left;">*632</td>
+<td style="text-align: left;">Snowflake-like, mirrors all pass through
+main centers. </td>
+</tr>
+<tr>
+<td style="text-align: left;">4-fold rotations and mirrors, mirrors
+through 4-fold centers, mirrors at 45° too</td>
+<td style="text-align: left;">*442</td>
+<td style="text-align: left;">Checkerboard or cross with mirrors in 4
+directions. </td>
+</tr>
+<tr>
+<td style="text-align: left;">4-fold rotations, mirrors in two
+perpendicular directions, but <strong>not</strong> all directions
+through 4-fold centers</td>
+<td style="text-align: left;">4*2</td>
+<td style="text-align: left;">Square patterns with some mirrors
+“missing”, often with glide reflections too. </td>
+</tr>
+<tr>
+<td style="text-align: left;">3-fold rotations, lots of mirrors, some
+3-centers <strong>not</strong> lying on a mirror line</td>
+<td style="text-align: left;">3*3</td>
+<td style="text-align: left;">Triangular motif with mirrors, but some
+3-centers sit “between” mirror lines. </td>
+</tr>
+<tr>
+<td style="text-align: left;">3-fold rotations, mirrors everywhere,
+every 3-center on a mirror</td>
+<td style="text-align: left;">*333</td>
+<td style="text-align: left;">Triangular kaleidoscope with every
+3-center on a mirror line. </td>
+</tr>
+<tr>
+<td style="text-align: left;">only 2-fold rotations, mirrors in a grid
+(both directions), no glides</td>
+<td style="text-align: left;">*2222</td>
+<td style="text-align: left;">Typical “brick corner” or pure orthogonal
+mirror grid. </td>
+</tr>
+<tr>
+<td style="text-align: left;">only 2-fold rotations, mirrors both
+directions, plus 2-fold centers <strong>off</strong> mirror lines</td>
+<td style="text-align: left;">2*22</td>
+<td style="text-align: left;">Looks like *2222 but with extra rotation
+centers floating between mirror lines. </td>
+</tr>
+<tr>
+<td style="text-align: left;">only 2-fold rotations, mirrors in just one
+direction, plus glides</td>
+<td style="text-align: left;">22*</td>
+<td style="text-align: left;">Stripe-like with mirrors in one direction
+but 2-fold spots between. </td>
+</tr>
+<tr>
+<td style="text-align: left;">no rotations &gt; 1, mirror in one
+direction only, no glides</td>
+<td style="text-align: left;">**</td>
+<td style="text-align: left;">Simple mirror-strip pattern (frieze-like
+walls). </td>
+</tr>
+<tr>
+<td style="text-align: left;">no rotations &gt; 1, mirror in one
+direction, glide in the same direction, “offset reflection”</td>
+<td style="text-align: left;">*×</td>
+<td style="text-align: left;">Pattern looks like reflected and then
+shifted along the mirror. </td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<h2>4. Step 4 – If no mirrors ask about glides and special points</h2>
+<ol>
+<li>“Do you see any rotation center?”<ul>
+<li>6-fold → 632.</li>
+<li>4-fold → 442.</li>
+<li>3-fold → 333.</li>
+<li>2-fold → 2222.</li>
+</ul>
+</li>
+<li>“If you see no rotation centers at all:”<ul>
+<li>Look for a <strong>glide reflection</strong>: reflect across a line, then slide along it, pattern matches.</li>
+<li>If you see glides in some direction → very likely ×× (two glide directions).</li>
+<li>If you see <strong>only translations</strong> (pure sliding symmetry, like a wallpaper with no flips or glides) → o.</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2>5. A simple 6-question “decision tree” cheat sheet</h2>
+<ol>
+<li>Can you find <strong>any center</strong> where a 180°, 120°, 90°, or 60° turn leaves the pattern unchanged?<ul>
+<li>If no → go to Q5.</li>
+</ul>
+</li>
+<li>What is the <strong>smallest</strong> such angle? (60°, 90°, 120°, 180° → 6, 4, 3, 2.)</li>
+<li>Do you see <strong>any mirror line</strong>?<ul>
+<li>If no → pick from 632 / 442 / 333 / 2222 using your smallest angle.</li>
+</ul>
+</li>
+<li>If yes (mirrors exist), circle a few rotation centers and mark mirror lines. Do mirrors go through all “main” rotation centers of highest order?<ul>
+<li>If yes → patterns like <em>632, </em>442, <em>333, </em>2222</li>
+<li>If no → patterns like 4<em>2, 3</em>3, 2<em>22, 22</em></li>
+</ul>
+</li>
+<li>If there are <strong>no rotation centers at all</strong>, but there <strong>is</strong> at least one mirror:<ul>
+<li>If mirrors only, no glides → **</li>
+<li>If mirror + glide in same direction → *×</li>
+</ul>
+</li>
+<li>If there are <strong>no rotation centers and no mirrors</strong>:<ul>
+<li>If you see a glide → ××</li>
+<li>If only translations → o</li>
+</ul>
+</li>
+</ol>
+<p><img alt="WallpaperIdGuide" src="./wallpaper-id-guide.png" /></p>
+<p><a href="https://en.wikipedia.org/wiki/Wallpaper_group">More details</a></p>
+<div align="center">⁂</div>
+</body>
+</html>
